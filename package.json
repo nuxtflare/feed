@@ -1,0 +1,39 @@
+{
+  "name": "feed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fast edge-cached news and tech feed template built with Nuxt 5 and NuxtFlare",
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "deploy": "nf deploy",
+    "deploy:no-build": "nf deploy --no-build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "postinstall": "nuxt prepare",
+    "prepare": "vp config",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.13.2",
+    "nitro": "3.0.261103-rc",
+    "nuxt": "npm:nuxt-nightly@^5.0.0-2612120032-25a8392",
+    "nuxtflare": "^0.1.3",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.165",
+    "@nuxt/devtools": "^4.3.0",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  }
+}
